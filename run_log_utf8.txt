@@ -1,0 +1,76 @@
+﻿
+> health-premium-ui@1.0.0 dev
+> vite
+
+node.exe : 
+[31mfailed to load 
+config from C:\Users\
+sanje\OneDrive\Pictur
+es\health-premium-ui\
+vite.config.js[39m
+At C:\Program Files\n
+odejs\npm.ps1:29 
+char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: ([31mfa   
+ iled to ....conf    
+ig.js[39m:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+[31merror when 
+starting dev server:
+Error [ERR_MODULE_NOT
+_FOUND]: Cannot find 
+package '@vitejs/plug
+in-react' imported 
+from C:\Users\sanje\O
+neDrive\Pictures\heal
+th-premium-ui\vite.co
+nfig.js.timestamp-176
+7731131233-f1ec010ba0
+235.mjs
+    at Object.getPack
+ageJSONURL (node:inte
+rnal/modules/package_
+json_reader:268:9)
+    at 
+packageResolve (node:
+internal/modules/esm/
+resolve:768:81)
+    at moduleResolve 
+(node:internal/module
+s/esm/resolve:854:18)
+    at 
+defaultResolve (node:
+internal/modules/esm/
+resolve:984:11)
+    at ModuleLoader.d
+efaultResolve (node:i
+nternal/modules/esm/l
+oader:685:12)
+    at #cachedDefault
+Resolve (node:interna
+l/modules/esm/loader:
+634:25)
+    at 
+ModuleLoader.resolve 
+(node:internal/module
+s/esm/loader:617:38)
+    at ModuleLoader.g
+etModuleJobForImport 
+(node:internal/module
+s/esm/loader:273:38)
+    at 
+ModuleJob._link (node
+:internal/modules/esm
+/module_job:135:49)[
+39m

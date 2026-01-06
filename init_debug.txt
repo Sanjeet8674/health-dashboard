@@ -1,0 +1,43 @@
+Git Version: 
+git version 2.47.1.windows.2
+ 
+Initializing Git... 
+Reinitialized existing Git repository in C:/Users/sanje/OneDrive/Pictures/health-premium-ui/.git/
+ 
+Directory Listing: 
+ Volume in drive C is OS
+ Volume Serial Number is BC1A-4CE4
+
+ Directory of C:\Users\sanje\OneDrive\Pictures\health-premium-ui
+
+07-01-2026  02:50    <DIR>          .
+07-01-2026  02:31    <DIR>          ..
+07-01-2026  02:50    <DIR>          .git
+07-01-2026  02:47             1,820 .gitignore
+07-01-2026  02:01             5,208 build_log.txt
+07-01-2026  02:01             1,160 build_log_2.txt
+07-01-2026  02:01             2,609 build_log_utf8.txt
+07-01-2026  02:48               288 debug_git.bat
+07-01-2026  02:50               286 debug_init.bat
+07-01-2026  02:49               262 debug_output.txt
+07-01-2026  02:20    <DIR>          dist
+07-01-2026  02:49               262 git_debug.log
+07-01-2026  01:51               286 index.html
+07-01-2026  02:50               191 init_debug.txt
+07-01-2026  02:25    <DIR>          node_modules
+07-01-2026  02:25           105,576 package-lock.json
+07-01-2026  02:25               499 package.json
+07-01-2026  01:51                81 postcss.config.js
+07-01-2026  02:32    <DIR>          public
+07-01-2026  01:51               117 README.md
+07-01-2026  01:55             2,942 run_log.txt
+07-01-2026  02:33             4,724 run_log_2.txt
+07-01-2026  01:57               394 run_log_2_utf8.txt
+07-01-2026  01:55             1,473 run_log_utf8.txt
+07-01-2026  01:51    <DIR>          src
+07-01-2026  02:48                 0 status.txt
+07-01-2026  01:51               133 tailwind.config.js
+07-01-2026  01:55                28 test_node.js
+07-01-2026  01:51               136 vite.config.js
+              22 File(s)        128,475 bytes
+               7 Dir(s)  35,247,992,832 bytes free

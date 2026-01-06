@@ -1,0 +1,133 @@
+﻿
+> health-premium-ui@1.0.0 build
+> vite build
+
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 41 modules transformed.
+node.exe : 
+[31mx[39m Build 
+failed in 850ms
+At C:\Program Files\n
+odejs\npm.ps1:29 
+char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: ([31mx   
+ [39m Build faile    
+d in 850ms:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+[31merror during 
+build:
+[31msrc/components/B
+ottomNav.jsx (1:9): 
+"Home" is not 
+exported by "node_mod
+ules/react-icons/fi/i
+ndex.esm.js", 
+imported by "src/comp
+onents/BottomNav.jsx"
+.[31m
+file: [36mC:/Users/s
+anje/OneDrive/Picture
+s/health-premium-ui/s
+rc/components/BottomN
+av.jsx:1:9[31m
+[33m
+1: import { Home, 
+Activity, User } 
+from 
+"react-icons/fi";
+            ^
+2: 
+3: export default 
+function BottomNav() 
+{
+[31m
+    at 
+getRollupError (file:
+///C:/Users/sanje/One
+Drive/Pictures/health
+-premium-ui/node_modu
+les/rollup/dist/es/sh
+ared/parseAst.js:401:
+41)
+    at error (file://
+/C:/Users/sanje/OneDr
+ive/Pictures/health-p
+remium-ui/node_module
+s/rollup/dist/es/shar
+ed/parseAst.js:397:42
+)
+    at Module.error (
+file:///C:/Users/sanj
+e/OneDrive/Pictures/h
+ealth-premium-ui/node
+_modules/rollup/dist/
+es/shared/node-entry.
+js:17022:16)
+    at 
+Module.traceVariable 
+(file:///C:/Users/san
+je/OneDrive/Pictures/
+health-premium-ui/nod
+e_modules/rollup/dist
+/es/shared/node-entry
+.js:17478:29)
+    at ModuleScope.fi
+ndVariable (file:///C
+:/Users/sanje/OneDriv
+e/Pictures/health-pre
+mium-ui/node_modules/
+rollup/dist/es/shared
+/node-entry.js:15141:
+39)
+    at FunctionScope.
+findVariable (file://
+/C:/Users/sanje/OneDr
+ive/Pictures/health-p
+remium-ui/node_module
+s/rollup/dist/es/shar
+ed/node-entry.js:5688
+:38)
+    at FunctionBodySc
+ope.findVariable (fil
+e:///C:/Users/sanje/O
+neDrive/Pictures/heal
+th-premium-ui/node_mo
+dules/rollup/dist/es/
+shared/node-entry.js:
+5688:38)
+    at 
+Identifier.bind (file
+:///C:/Users/sanje/On
+eDrive/Pictures/healt
+h-premium-ui/node_mod
+ules/rollup/dist/es/s
+hared/node-entry.js:5
+462:40)
+    at 
+CallExpression.bind (
+file:///C:/Users/sanj
+e/OneDrive/Pictures/h
+ealth-premium-ui/node
+_modules/rollup/dist/
+es/shared/node-entry.
+js:2825:28)
+    at 
+CallExpression.bind (
+file:///C:/Users/sanj
+e/OneDrive/Pictures/h
+ealth-premium-ui/node
+_modules/rollup/dist/
+es/shared/node-entry.
+js:12172:15)[39m
